@@ -32,6 +32,8 @@ public final class ViewToolbar extends Composite<HorizontalLayout> {
             actions.setJustifyContentMode(FlexComponent.JustifyContentMode.BETWEEN);
             layout.add(actions);
         }
+
+        layout.add(new TextReader());
     }
 
     public static Component group(Component... components) {
